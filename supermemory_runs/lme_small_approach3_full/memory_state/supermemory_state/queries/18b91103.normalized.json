@@ -1,0 +1,209 @@
+{
+  "question_id": "18b91103",
+  "query_fingerprint": "cb9ea8d911ae72540c41492d662c9e84b6a9899508d31da2ce97a9c577392eed",
+  "duration_seconds": 0.6688802079952438,
+  "context_items": [
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 1] trajectory=91870469 state=49 score=0.8502\nMemory: On ServiceNow catalog page for iPad pro, the storage option '256\u202fGB\u202f[add\u202f$100.00]' (option 1) is selected.\nDocument summary: The document captures a structured UI observation snapshot of a ServiceNow catalog item page for an iPad Pro (State index 49, Trajectory ID 91870469). It details the page\u2019s URL, observed accessibility landmarks, interactive controls, and table content, including headings, region labels, and various buttons. The agent\u2019s interpretation indicates an intent to select the 256 GB storage option and proceed with ordering. An action attempt sets a radio button ('a269'), but success is unverified. Accessibility evidence includes title, status messages, and ARIA live regions. The page presents 10 configurable options, showing the first as selected. Interactive controls list navigation menus, a quantity combobox, an 'Order Now' button, and an disabled 'Add to Cart' button, reflecting the item\u2019s current state. The table presents a list of unrelated navigation-related cells but fails to show headers, suggesting possible schema mismatch or rendering issue. Overall, the document provides a detailed stateful snapshot of the UI, useful for troubleshooting selection and ordering flow within ServiceNow."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/91870469/49.png"
+    },
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 2] trajectory=857659bd state=21 score=0.8459\nMemory: Adobe Creative Cloud is a Service Catalog item priced $0.00 with 2 Days delivery time, type Item, available on Desktop Only, and not hidden.\nDocument summary: This document captures a detailed UI observation of a ServiceNow catalog items page (catalog list) at state 21 of trajectory 857659bd. The URL points to the catalog items list view. The agent interpreted a manual action (clicking element with ID\u00a01954) but did not confirm success. Accessible landmarks include multiple live regions, a filtering toolbar, and a list of filter controls. The page header is \u201cCatalog Items.\u201d An extensive options menu is enumerated (127 options), with several currently selected or disabled (e.g., Name, Actions on selected rows\u2026, Type). The interface contains interactive controls such as buttons for actions, filter visibility, new items, sorting, and a table with pagination controls. Two tables are captured: Table\u202f1 (only a few rows with missing headers) and Table\u202f2, the main \u201cCatalog Items\u201d table showing 20 visible rows out of 191, with columns for selection, name, catalog, category, type, price, class, delivery time, description, availability, and automation level. The summary includes evidence of accessibility hints, static text, and hints for good filter navigation. This record is useful for troubleshooting UI functionality, verifying element availability for automated testing, and reviewing accessibility compliance within ServiceNow catalog lists."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/857659bd/21.png"
+    },
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 3] trajectory=afc7df70 state=16 score=0.8440\nMemory: Catalog item 'Adobe Creative Cloud' has price $0.00, type Item, category Software, catalog Service Catalog, short description 'More connected ways of creating and sharing', class Software Catalog, delivery time 2 Days, availability Desktop Only.\nDocument summary: This document captures a structured UI observation of the ServiceNow catalog items list page (URL: https://workarenapublic16.service-now.com/now/nav/ui/classic/params/target/sc_cat_item_list.do\u2026). At state index 16, the agent viewed a filtered catalog list (186 total items, 20 visible rows) with several applied filter conditions (e.g., Type not equal to Bundle, Class not Order guide, etc.) and added three sort conditions (a to z, Access Type a to z, Hide Quantity z to a). The UI consists of primary navigation menus, a filtering toolbar, a table with 16 visible columns (Select All, Name, Short description, etc.), and a set of 37 action options. The agent attempted a manual action to change sorting, using the option identifier 'a2765' for 'z to a'. Accessibility evidence includes page titles, skip links, dynamic regions, head\u2011less menu states, and various live announcements. The table shows sample records ranging from generic \u201cItem\u201d entries to hardware/ software catalog items such as \u201cApple iPhone 13\u201d, \u201c3M Privacy Filter \u2013 Lenovo X1 Carbon\u201d, and \u201cAdobe Creative Cloud\u201d, each with fields like price, delivery time, availability, and tags. The snapshot also records the presence of pagination controls, sorting headers, and the overall read\u2011only mode of the catalog items table."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/afc7df70/16.png"
+    },
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 4] trajectory=afc7df70 state=15 score=0.8421\nMemory: Catalog item 'Adobe Creative Cloud' has price $0.00, type Item, category Software, catalog Service Catalog, short description 'More connected ways of creating and shar...', class Software Catalog, delivery time 2 Days, availability Desktop Only.\nDocument summary: A detailed, state\u201116 record of a ServiceNow catalog items page (URL\u202fhttps://workarenapublic16.service\u2011now.com/now/nav/ui/classic/params/target/sc_cat_item_list.do\u2026).  It captures the entire UI hierarchy: global navigation, primary menus, filter toolbar, table controls, and the visible catalog item table (20 rows, 16 columns).  The observation notes the developer/operator selected a manual action and pressed Enter on the key \u201ca2671\u201d.  Accessibility landmarks, labels, button states, and table header/row data are exhaustively listed, along with filtering conditions (\u201cType\u202f\u2260\u202fBundle\u201d, \u201cClass\u202f\u2260\u202fOrder guide\u201d, etc.).  The summary is optimized for searching ServiceNow catalog item interfaces, filter configurations, and action menus."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/afc7df70/15.png"
+    },
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 5] trajectory=857659bd state=4 score=0.8368\nMemory: Catalog item 'Adobe Creative Cloud': type Item, category Service Catalog, class Software Catalog, price $0.00, delivery 2 Days\nDocument summary: This document captures a structured UI observation (State 4) of the ServiceNow catalog items list page at the URL https://workarenapublic17.service-now.com/sc_cat_item_list.do?sysparm_userpref_module=d420ccf0c611227a006d23ea39bc4207&sysparm_query=type!%3Dbundle%5Esys_class_name%21%3Dsc_cat_item_guide%5Etype%21%3Dpackage%5Esys_class_name%21%3Dsc_cat_item_content%5Epublished_refISEMPTY%5EEQ. The page displays a filtering toolbar with various conditions (Type is not Bundle, Class is not Order guide, etc.) and a toolbar that includes actions like \u2018Actions\u2019, \u2018Show/Hide filter\u2019, \u2018Search\u2019, \u2018New\u2019, \u2018Run filter\u2019, and \u2018Add a new AND filter condition\u2019. A sizeable dropdown list offers 36 options for visibility, including sorting and tagging features, with several disabled tags. The primary table shows 20 out of a total of 185 catalog items, with columns for attributes such as Name, Short description, Category, Type, Price, Class, Delivery time, Availability, and a few hidden columns. The visible records list items ranging from hardware (e.g., 3M Privacy Filters, Apple iPad 3) to software (e.g., Adobe Acrobat, Microsoft Access) and service catalog items (e.g., Add/Remove users from group). Each record includes actions for Select, Preview, Open, and displays metadata like price, delivery time, description, and fulfillment automation level. The UI also contains accessibility landmarks, head\u2011rings, live status messages, and paginated navigation controls. The agent\u2019s attempted next step was to click on the UI element labeled \u201846\u2019, presumably a record or action button, while acknowledging that success of that action was unverified."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/857659bd/4.png"
+    },
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 6] trajectory=3c588c61 state=24 score=0.8360\nMemory: Catalog item 'Adobe Creative Cloud': Short description: 'More connected ways of creating and shar...'; Catalogs: Service Catalog; Category: Open record: Software; Type: Item; Price: $0.00; Class: Software Catalog; Delivery time: 2 Days; Description: <p><span style=\"font-size: medium;...; Fulfillment automation level: (empty).\nDocument summary: This document is a structured UI observation from a ServiceNow session (Trajectory ID: 3c588c61, State index: 24). It captures the Catalog Items page (URL: https://empmassimo20.service-now.com/now/nav/ui/classic/params/target/sc_cat_item_list.do...), showing 124 visible rows of catalog items, with columns such as Name, Short Description, Category, Type, Price, Class, Delivery Time, and Fulfillment Automation Level. The agent attempted to search for \"Requested Items\" and pressed Enter, planning to open the Requested Items module via the Global \"All\" menu. Accessibility evidence includes page title \"Catalog Items | ServiceNow\" and global skip links, announcement regions, as well as interactive controls (search boxes, comboboxes, action menus, batch action options). The observation lists 34 available options, with selections on Name and Actions on selected rows. Detailed record data for 21 items (e.g., 3M Privacy Filters, Apple products, software packages, network change templates) includes prices, delivery times, and fulfillment automation states. The document also notes the presence of a standard change template, a task record (Assign Office Space), and fully automated account request items. The UI contains navigation menus (All, Favorites, History, Workspaces, More menus), a filter toolbar, and a pagination control showing 1\u201120 of 124 rows. The agent's interpretation hints at navigating to the Requested Items module by expanding the \"All\" application menu and selecting the module."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/3c588c61/24.png"
+    },
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 7] trajectory=4919aae9 state=77 score=0.8331\nMemory: The current ServiceNow catalog search results for the keyword 'tablet' returned unrelated items; the user should target 'Microsoft Surface' to find the desired hardware.\nDocument summary: This document details an observation from State 77 during a ServiceNow catalog search session focused on finding hardware for a tablet. The user performed a generic search for the term 'tablet,' which returned unrelated software installation services. Noticing this issue, the agent proposes to refine the query to the more specific keyword \"Microsoft Surface\" and re-run the search, expecting auto\u2011complete suggestions to guide them to the correct hardware item. The record showcases a variety of accessibility evidence such as captured page titles, landmark navigation elements, status messages, and screen reader alert levels. Two tables are listed (Catalog Search Results and a generic Visible table) but suffer from missing header definitions leading to unnamed column labels. The interface includes pagination controls, a combobox with an active request ID, and a sidebar with user status. Notably, the attempt to press the \u2018Enter\u2019 key on a key code identified as 'd85' is recorded as an issued action. This entry provides insight into how the agent interprets UI state and plans to move forward to locate the desired catalog item, highlighting both UI structure and accessibility cues for future search assistance."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/4919aae9/77.png"
+    },
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 8] trajectory=857659bd state=40 score=0.8288\nMemory: Catalog Items visible list (20 records shown at state 857659bd): 1) \"3M Privacy Filter - Lenovo X1 Carbon\" \u2013 Catalog: Service Catalog, Category: Peripherals, Type: Item, Price: $43.19, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop Only. 2) \"3M Privacy Filter - MacBook Pro\" \u2013 Catalog: Service Catalog, Category: Peripherals, Type: Item, Price: $42.23, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop Only. 3) \"3M Privacy Filter - Macbook Pro Retina\" \u2013 Catalog: Service Catalog, Category: Peripherals, Type: Item, Price: $40.31, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop Only. 4) \"Microsoft Access\" \u2013 Catalog: Service Catalog, Category: Software, Type: Item, Price: $139.99, Class: Software Catalog, Delivery time: 1 Day, Availability: Desktop and Classic Mobile. 5) \"Adobe Acrobat\" \u2013 Catalog: Service Catalog, Category: Software, Type: Item, Price: $139.99, Class: Software Catalog, Delivery time: 1 Day, Availability: Desktop and Classic Mobile. 6) \"Add network switch to datacenter cabinet\" \u2013 Catalog: Service Catalog, Category: Network Standard Changes, Type: Item, Price: $0.00, Class: Standard Change Template, Delivery time: 2 Days, Availability: Desktop Only. 7) \"Add/Remove users from group\" \u2013 Catalog: Service Catalog, Category: Services, Type: Item, Price: $0.00, Class: Catalog Item, Delivery time: 2 Days, Availability: Desktop Only. 8) \"Adobe Acrobat Pro\" \u2013 Catalog: Service Catalog, Category: Software, Type: Item, Price: $0.00, Class: Software Catalog, Delivery time: 2 Days, Availability: Desktop Only. 9) \"Adobe Creative Cloud\" \u2013 Catalog: Service Catalog, Category: Software, Type: Item, Price: $0.00, Class: Software Catalog, Delivery time: 2 Days, Availability: Desktop Only. 10) \"Apple iPad 3\" \u2013 Catalog: Service Catalog, Category: Tablets, Type: Item, Price: $600.00, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop and Classic Mobile. 11) \"Apple iPhone 13\" \u2013 Catalog: Service Catalog, Category: Mobiles, Type: Item, Price: $799.00, Class: Catalog Item, Delivery time: 2 Days, Availability: Desktop Only. 12) \"Apple iPhone 13 pro\" \u2013 Catalog: Service Catalog, Category: Mobiles, Type: Item, Price: $999.00, Class: Catalog Item, Delivery time: 2 Days, Availability: Desktop Only. 13) \"Apple iPhone 4 Cable\" \u2013 Catalog: Service Catalog, Category: Peripherals, Type: Item, Price: $19.00, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop Only. 14) \"Apple iPhone 5\" \u2013 Catalog: Service Catalog, Category: Mobiles, Type: Item, Price: $599.99, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop and Classic Mobile. 15) \"Apple iPhone 5 Cable\" \u2013 Catalog: Service Catalog, Category: Peripherals, Type: Item, Price: $19.00, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop Only. 16) \"Apple iPhone 6s\" \u2013 Catalog: Service Catalog, Category: Hardware, Type: Item, Price: $799.99, Class: Catalog Item, Delivery time: 2 Days, Availability: Desktop and Classic Mobile. 17) \"Apple iPhone 6s Plus\" \u2013 Catalog: Service Catalog, Category: Mobiles, Type: Item, Price: $799.99, Class: Catalog Item, Delivery time: 2 Days, Availability: Desktop and Classic Mobile. 18) \"Apple MacBook Pro 15\" \u2013 Catalog: Service Catalog, Category: Hardware, Type: Item, Price: $1,099.99, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop and Classic Mobile. 19) \"Apple Thunderbolt to Ethernet Adapter\" \u2013 Catalog: Service Catalog, Category: Peripherals, Type: Item, Price: $30.89, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop Only. 20) \"Apple USB Ethernet Adapter\" \u2013 Catalog: Service Catalog, Category: Peripherals, Type: Item, Price: $28.13, Class: Hardware Catalog, Delivery time: 2 Days, Availability: Desktop Only.\nDocument summary: This JSON document represents a structured UI observation snapshot (state 40) from a ServiceNow Service Catalog Items page. It captures the URL, page landmarks, interactive controls, accessibility evidence, and two visible tables: the overall list of catalog items and a filter condition builder. The snapshot includes details of 36 selectable options (e.g., Name, Category, Actions on selected rows), 20 catalog item records with attributes such as name, price, type, and availability, and a visible filter condition consisting of type, short description, active status, and category checks. The agent attempted to select an empty option in the filter, and the action was logged though success was not verified. The summary provides a comprehensive view of the UI state, enabling debugging or automation decisions for agents interfacing with the ServiceNow catalog interface."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/857659bd/40.png"
+    },
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 9] trajectory=4919aae9 state=67 score=0.8287\nMemory: Catalog search results included 8 selectable options: Microsoft Wired Keyboard, Access, Project Pro for Office 365, Visio Pro for Office 365, Adobe Acrobat Pro, Sales Laptop, New Email Account, Development Laptop (PC).\nDocument summary: The document captures a structured UI observation from a ServiceNow instance during a catalog search workflow (State 67). The agent is attempting to locate a \"Microsoft Surface Pro 3\" device. The search term \"Surface\" yields no direct matches, but the type\u2011ahead suggests a catalog item labeled \"Sales Laptop\", which likely contains the desired Surface model. An attempted action filled the field with the value 'Microsoft' using a form element designated by id 'd99'. The page contains numerous navigation links (skip links, primary menu, favorites, history, workspaces, etc.), a combobox for search context, and a catalog search results table that currently shows minimal data (only a single row with \"Back\" and a navigation label). Additional UI elements include buttons for feature toggles (e.g., Show help, Show notifications) and an accessible search combobox providing autocomplete suggestions. The document lists eight catalogue options, none selected, and highlights accessibility announcements. Overall, the snapshot demonstrates an unverified plan to progress by opening the \"Sales Laptop\" catalog item in hopes of selecting a Microsoft Surface Pro 3 model."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/4919aae9/67.png"
+    },
+    {
+      "type": "text",
+      "value": "[Retrieved evidence 10] trajectory=3c588c61 state=11 score=0.8228\nMemory: Requested Item RITM0010527 is an Adobe Creative Cloud with approval status 'Approved', quantity of 5, and stage 'Fulfillment (In progress)'\nDocument summary: This document records state\u202f11 of a ServiceNow Requested Items View \u2013 Self Service, captured at URL https://empmassimo20.service-now.com/now/nav/ui/classic/params/target/sc_req_item_list.do... The snapshot shows 18 visible records in the table with columns for Number, Catalog, Item, Approval, Quantity, and Stage, along with navigation, filter controls, and various action menus. An agent attempted to open the operator dropdown for a \u201cRequested for\u201d filter condition (clicking element \u2018a1829\u2019) and planned to add a \"contains\" operator. The page includes 33 action menu options, primary navigation links, and accessibility landmarks. The document notes the lack of column headers in one table and describes the visible tooltip and banner elements. It serves as a structured UI observation for automating or auditing ServiceNow UI interactions."
+    },
+    {
+      "type": "image",
+      "value": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/3c588c61/11.png"
+    }
+  ],
+  "evidence_provenance": [
+    {
+      "rank": 0,
+      "result_id": "c7pnefEYsh2RzHY8GkmBDY",
+      "result_kind": "memory",
+      "score": 0.8502468304999998,
+      "trajectory_id": "91870469",
+      "state_index": 49,
+      "document_ids": [
+        "lme2-e7c85847d671f3754c3128920285bc42b87be774b72504910ea1665d"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/91870469/49.png"
+    },
+    {
+      "rank": 1,
+      "result_id": "QboPnmfvsjxvghfKS7PE28",
+      "result_kind": "memory",
+      "score": 0.8459398619999999,
+      "trajectory_id": "857659bd",
+      "state_index": 21,
+      "document_ids": [
+        "lme2-b341ee8eeaf3544351d296c48b29dffe2868eee252144e0e43491105"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/857659bd/21.png"
+    },
+    {
+      "rank": 2,
+      "result_id": "qhQ2kqYGW5W72ivT8cdz7q",
+      "result_kind": "memory",
+      "score": 0.844011887,
+      "trajectory_id": "afc7df70",
+      "state_index": 16,
+      "document_ids": [
+        "lme2-28290d4d69222c37becc09b896e1862e85215b9aa67f5fb9a4c0234e"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/afc7df70/16.png"
+    },
+    {
+      "rank": 3,
+      "result_id": "DiXonqxVYkxTxYwWAWxZ57",
+      "result_kind": "memory",
+      "score": 0.842128463,
+      "trajectory_id": "afc7df70",
+      "state_index": 15,
+      "document_ids": [
+        "lme2-c47d324eadd95f561fbc647c4f47c931483457a5888445e3312da478"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/afc7df70/15.png"
+    },
+    {
+      "rank": 4,
+      "result_id": "29SUhNiQqJcnVTtEPY8fcL",
+      "result_kind": "memory",
+      "score": 0.8368386124999999,
+      "trajectory_id": "857659bd",
+      "state_index": 4,
+      "document_ids": [
+        "lme2-da004e1edcb810d777e3b5aabeb8b3f7b7c1f87b7ed2c9d3f1e81ad8"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/857659bd/4.png"
+    },
+    {
+      "rank": 5,
+      "result_id": "CAM1dW1aDJUp88wzk33Exz",
+      "result_kind": "memory",
+      "score": 0.836004,
+      "trajectory_id": "3c588c61",
+      "state_index": 24,
+      "document_ids": [
+        "lme2-19c242e282ea7c797ca7af978c9a1700b906f23e37d3775b22ecd6c9"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/3c588c61/24.png"
+    },
+    {
+      "rank": 6,
+      "result_id": "Z2nE6K3VQVyrYMhK2dsU7W",
+      "result_kind": "memory",
+      "score": 0.8331373029999999,
+      "trajectory_id": "4919aae9",
+      "state_index": 77,
+      "document_ids": [
+        "lme2-903b1c649582f72cef14fc4ef7fc399aa25c915a9d4d920030001c47"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/4919aae9/77.png"
+    },
+    {
+      "rank": 7,
+      "result_id": "xDdVn1XgGAg2fYtSvM8Wb2",
+      "result_kind": "memory",
+      "score": 0.828811325,
+      "trajectory_id": "857659bd",
+      "state_index": 40,
+      "document_ids": [
+        "lme2-87ab5d8cc79318e5366f8104fbc0ae421f9acdaca2e72dbb21b068ba"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/857659bd/40.png"
+    },
+    {
+      "rank": 8,
+      "result_id": "4nLbCinhhEmsFyiDN1azBE",
+      "result_kind": "memory",
+      "score": 0.8287377249999999,
+      "trajectory_id": "4919aae9",
+      "state_index": 67,
+      "document_ids": [
+        "lme2-c27b8457d8fed86289cd6a10af46339629cf972788563f18bfb212ca"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/4919aae9/67.png"
+    },
+    {
+      "rank": 9,
+      "result_id": "wQAHTnjdkRx3XvLKztgrK2",
+      "result_kind": "memory",
+      "score": 0.8227726289999999,
+      "trajectory_id": "3c588c61",
+      "state_index": 11,
+      "document_ids": [
+        "lme2-e436e757d568eb940e9d63ffb07c847981cab667053283965f6dffdb"
+      ],
+      "screenshot_path": "/Users/vedantmahajan/Desktop/Supermemory/LongMemEval-V2/data/longmemeval-v2/screenshots/3c588c61/11.png"
+    }
+  ]
+}
